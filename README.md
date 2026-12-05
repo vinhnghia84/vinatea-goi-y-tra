@@ -10,7 +10,9 @@ kèm nút dẫn sang trang sản phẩm trên https://travinatea.com.vn.
 - Ô "kể thêm" tuỳ chọn, nhận diện từ khoá (mang thai, lạnh bụng, người lớn tuổi, văn phòng, huyết áp…).
 - Lọc trà có caffeine khi khách uống buổi tối, nhạy caffeine hoặc đang mang thai.
 - Cảnh báo hỏi ý kiến bác sĩ khi khách nhắc tới thai kỳ, bệnh nền hoặc đang dùng thuốc.
-- Danh mục 31 sản phẩm đại diện, giá tham khảo theo website.
+- Danh mục 32 sản phẩm đại diện: tên, ảnh, giá, thành phần và hướng dẫn pha lấy từ travinatea.com.vn (12/2026).
+- Kết quả trực quan: ảnh sản phẩm, thang độ đậm / hương thơm / caffeine, các bước pha bằng biểu tượng.
+- Lưu ý caffeine: chỉ Trà Vinatea Good Night dùng trà đã tách caffeine; các trà thảo mộc khác có phối trà xanh hoặc trà đen.
 
 > Phần "AI hiểu nhu cầu" hiện được mô phỏng bằng quy tắc. Bản tiếp theo sẽ gọi mô hình AI qua một hàm máy chủ (Vercel / Cloudflare Workers).
 
@@ -40,9 +42,8 @@ Mở trực tiếp file `index.html` bằng trình duyệt, không cần cài đ
 
 ## Việc cần làm tiếp
 
-- [ ] Xác nhận với Vinatea trà thảo mộc nào hoàn toàn không có caffeine.
 - [ ] Bộ phận pháp chế duyệt câu chữ mô tả công dụng.
-- [ ] Thêm ảnh sản phẩm thật.
+- [ ] Đồng bộ tự động giá, tình trạng còn hàng từ Haravan.
 - [ ] Gắn mô hình AI qua hàm máy chủ (khoá API lưu trong biến môi trường, không đưa lên GitHub).
 - [ ] Thống kê ẩn danh: nhu cầu khách chọn, sản phẩm được gợi ý, tỉ lệ bấm mua.
 
