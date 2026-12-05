@@ -30,8 +30,8 @@ img{max-width:100%}
 .top,.wrap{position:relative;z-index:1}
 .top{padding:14px 16px 0}
 .top div{max-width:560px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:18px;padding:10px 12px 10px 16px;box-shadow:var(--sh)}
-.top b{font-weight:800;font-size:17px;display:flex;align-items:center;gap:8px}.top b svg{width:22px;height:22px}
-.top em{font-style:normal;font-size:12px;font-weight:600;color:var(--deep);background:var(--tint);border-radius:10px;padding:6px 10px}
+.top b{font-weight:800;font-size:16px;color:var(--deep);display:flex;align-items:center;gap:8px}.top b svg{width:22px;height:22px}
+.logo{display:block;flex:none;line-height:0}.logo img{height:44px;width:auto;border-radius:10px;display:block}
 .wrap{max-width:560px;margin:0 auto;padding:18px 16px 40px}
 .glass{background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);box-shadow:var(--sh)}
 .bar{height:8px;border-radius:9px;overflow:hidden;margin-bottom:18px}
@@ -84,7 +84,7 @@ textarea:focus{outline:3px solid #9fd27a;outline-offset:1px}
 <svg viewBox="0 0 100 100" style="width:220px;right:-70px;bottom:40px;transform:rotate(140deg)"><use href="#lf"/></svg>
 <svg viewBox="0 0 100 100" style="width:120px;right:8%;top:-30px;transform:rotate(60deg);opacity:.35"><use href="#lf"/></svg>
 </div>
-<header class="top"><div><b><svg viewBox="0 0 100 100"><use href="#lf"/></svg>Vinatea · Gợi ý trà</b><em>Bản demo</em></div></header>
+<header class="top"><div><a class="logo" href="https://travinatea.com.vn/" target="_blank" rel="noopener"><img src="logo-vinatea.png" alt="Vinatea – Since 1958" width="480" height="166"></a><b><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#lf"/></svg>Gợi ý trà</b></div></header>
 <main class="wrap" id="app" aria-live="polite"></main>
 
 <style>
@@ -163,7 +163,7 @@ olTH:{n:"Trà OoLong Thượng Hạng (Lon Cao Cấp 120g)",p:380000,u:"tra-oolo
 bachLon:{n:"Bạch Trà Trăm Năm (Lon Cao Cấp 100g)",p:978000,u:"bach-tra-tram-nam",i:IMG+"1_ed10c0d98efe4c83927efdcf05ef2222.jpg",g:"Quà cao cấp",d:1,t:2,c:2,b:"am",x:"Bạch trà từ búp non phủ lông tơ trắng, vị thanh tinh tế."},
 hongvuong:{n:"Hồng Vương Trà",p:1265000,u:"bo-vip-hong-vuong-tra",i:IMG+"d30c66f9ecf40faa56e5.jpg",g:"Quà cao cấp",d:3,t:3,c:2,b:"hv",x:"Bộ quà cao cấp, hộp sang trọng cho dịp đặc biệt."},
 bachBo:{n:"Trà VIP Bạch Trà Trăm Năm Vinatea",p:1725000,u:"bo-vip-bach-tra-tram-nam",i:IMG+"150de052065fe501bc4e.jpg",g:"Quà cao cấp",d:1,t:2,c:2,b:"am",x:"Bộ quà bạch trà cao cấp, pha được 8–10 lần nước."},
-dinhxuan:{n:"Đinh Xuân Trà",p:2070000,u:"bo-vip-dinh-xuan-tra",i:IMG+"d5201394e19902c75b88.jpg",g:"Quà cao cấp",d:2,t:3,c:2,b:"dx",x:"Bộ quà đầu bảng, hợp biếu lãnh đạo, đối tác lớn dịp Tết."}
+dinhxuan:{n:"Đinh Xuân Trà",p:2070000,u:"bo-vip-dinh-xuan-tra",i:IMG+"d5201394e19902c75b88.jpg",g:"Quà cao cấp",d:2,t:3,c:2,b:"dx",x:"Bộ quà đầu bảng, hợp biếu đối tác lớn dịp Tết."}
 };
 /* Hướng dẫn pha tóm tắt từ trang sản phẩm Vinatea */
 const BREW={tl:[["bag","1 túi lọc","vào tách"],["drop","150–250ml","nước sôi"],["clock","3–5 phút","nhúng túi vài lần"]],
@@ -213,7 +213,7 @@ muon:{t:"Bạn mong muốn điều gì nhất từ một tách trà?",o:[["thugi
 caf:{t:"Cơ thể bạn với caffeine thế nào?",h:"Cà phê, trà đậm…",one:1,o:[["nhay","Dễ mất ngủ, hồi hộp","Khi uống cà phê hay trà đậm",I.moon],["bt","Bình thường","",I.cup],["kr","Không rõ","",I.any]]},
 vi:{t:"Bạn thích hương vị nào?",o:[["dam","Đậm đà, chát nhẹ","Hậu ngọt",I.strong],["hoa","Thơm hương hoa","Nhài, sen, hồng",I.flower],["traicay","Trái cây, tươi mát","Đào, dâu",I.fruit],["nhe","Thanh nhẹ, dễ uống","",I.light]]},
 pha:{t:"Bạn thường pha trà thế nào?",one:1,o:[["tuiloc","Túi lọc cho nhanh","1 túi, 3–5 phút",I.bag],["am","Pha ấm, thong thả","Trà sợi, búp",I.pot],["lon","Pha số lượng lớn","Trà đá, trà sữa, quán",I.jug]]},
-ai:{t:"Bạn tặng ai?",one:1,o:[["ongba","Ông bà, cha mẹ","",I.elder],["sep","Sếp, đối tác","",I.boss],["ban","Bạn bè, đồng nghiệp","",I.friends]]},
+ai:{t:"Bạn tặng ai?",one:1,o:[["ongba","Ông bà, cha mẹ","",I.elder],["sep","Đối tác","Khách hàng, đối tác kinh doanh",I.boss],["ban","Bạn bè, đồng nghiệp","",I.friends]]},
 ns:{t:"Ngân sách khoảng bao nhiêu?",o:[["n1","Dưới 150.000₫","",coins(1)],["n2","150.000 – 500.000₫","",coins(2)],["n3","500.000 – 1.000.000₫","",coins(3)],["n4","Trên 1.000.000₫","",coins(4)]]}
 };
 
@@ -288,7 +288,7 @@ function start(){
  <button class="btn" id="st">Bắt đầu</button>
  <h3>Một vài sản phẩm của Vinatea</h3>
  <div class="strip">${show.map(k=>{const p=P[k];return `<a href="${URL0+p.u}" target="_blank" rel="noopener"><span class="glass">${pic(p)}</span>${esc(p.g)}</a>`}).join("")}</div>
- <p class="small">Bản demo nội bộ. Phần "AI hiểu nhu cầu" đang mô phỏng bằng quy tắc. Tên, ảnh, giá và hướng dẫn pha lấy từ travinatea.com.vn (12/2026); giá có thể thay đổi.</p>`;
+ <p class="small">Tên, ảnh, giá và hướng dẫn pha theo travinatea.com.vn; giá có thể thay đổi.</p>`;
  document.getElementById("st").onclick=()=>{A={};hist=[];go("muc")};
 }
 
@@ -306,7 +306,7 @@ function pick(){
   const T={n1:["senLon","cucLon","nhaiLon80","hongshan"],n2:["tn8","olHCK","olTH"],n3:["bachLon","olTH","tn8"],n4:["hongvuong","bachBo","dinhxuan"]}[A.ns];
   const pref={ongba:{n1:"cucLon",n2:"tn8",n3:"bachLon",n4:"bachBo"},sep:{n1:"hongshan",n2:"olTH",n3:"olTH",n4:"dinhxuan"},ban:{n1:"nhaiLon80",n2:"olHCK",n3:"bachLon",n4:"hongvuong"}}[A.ai][A.ns];
   ids=[pref,...T.filter(x=>x!==pref)];
-  why.push({ongba:"Người lớn tuổi thường quen vị trà Việt truyền thống, nên mình ưu tiên hương vị quen thuộc, dễ uống.",sep:"Biếu sếp hay đối tác cần chỉn chu, nên mình ưu tiên hộp, lon cao cấp và dòng trà có tiếng.",ban:"Quà cho bạn bè nên vừa đẹp vừa dễ dùng, để ai cũng thưởng thức được."}[A.ai]);
+  why.push({ongba:"Người lớn tuổi thường quen vị trà Việt truyền thống, nên mình ưu tiên hương vị quen thuộc, dễ uống.",sep:"Quà biếu đối tác cần chỉn chu, nên mình ưu tiên hộp, lon cao cấp và dòng trà có tiếng.",ban:"Quà cho bạn bè nên vừa đẹp vừa dễ dùng, để ai cũng thưởng thức được."}[A.ai]);
   why.push("Các gợi ý đều nằm trong ngân sách "+Q.ns.o.find(o=>o[0]===A.ns)[1]+".");
  }else{
   const strict=A.luc==="toi"||A.muon==="thugian"||A.caf==="nhay"||sig.includes("Đang mang thai");
